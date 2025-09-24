@@ -1,0 +1,14 @@
+docker pull mysql
+
+docker run --name mysql-container -e MYSQL_ROOT_PASSWORD=root -d mysql:latest
+
+docker logs mysql-container5
+
+docker exec -it d85d44aaa965 sh
+ -for virtual folder
+
+
+docker exec -it mysql-container5 mysql -u root -p
+
+
+

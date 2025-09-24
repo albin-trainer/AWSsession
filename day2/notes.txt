@@ -1,0 +1,19 @@
+https://notepad.pw/cg_dec_24
+
+sudo apt update && sudo apt upgrade -y
+
+sudo apt install -y openjdk-17-jdk
+
+sudo apt install -y maven
+
+sudo apt install -y git
+
+
+3.111.39.166
+
+13.201.229.85
+
+--every time when v restart  new ip address will get generate.
+To make a permenent ip address use Elastic IP addresses, which is not free
+--evern though u ll get new ip address for every restart, user data will get retained
+

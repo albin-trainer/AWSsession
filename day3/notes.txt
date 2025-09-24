@@ -1,0 +1,12 @@
+1) pulled mysql img 
+2) listed all the images
+3) started the container
+4) opened the container file system
+5) run the mysq1
+6) create tables .... etc
+7) stop the container
+8) again start the container
+9)  list all running containers
+10) list all running, stopped, exited container
+11) remove the container
+12) remove the image

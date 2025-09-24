@@ -1,0 +1,20 @@
+1) create a Dockerfile
+   contents
+   ------
+   FROM ubuntu
+   RUN mkdir myfirstfolder
+   RUN echo "hello GN"> ./myfirstfolder/hello.txt
+   CMD ["tail", "-f", "/dev/null"] // this will not allow to stop container
+2) save the file
+3) create the image
+    sudo docker build -t myimg . // dot indicates Dockerfile present cur folder
+4) sudo docker images
+    -list of images
+5) sudo docker run myimg
+    --here we hv used command that will not allow to stop so v hv open a new window
+6) in new window
+   sudo docker ps
+     -list running containers
+7) sudo docker exec -it <containerid> sh
+    ls // to list all folders
+    //observe the folders and file creation
